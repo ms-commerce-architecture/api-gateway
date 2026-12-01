@@ -29,9 +29,6 @@ build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
-### VS Code ###
-.vscode/
-data
 # Ignore MySQL data volume
 volume-data/mysql_keycloak_data/
 
@@ -41,3 +38,28 @@ volume-data/mysql_keycloak_data/
 
 # Ignore log files
 *.log
+
+docker/tempo
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# Runtime data and local service state
+/data/
+/loki-wal/
+/docker/loki-wal/
+
+# Java crash and diagnostic output
+hs_err_pid*
+replay_pid*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local editor settings
+.vscode/
+

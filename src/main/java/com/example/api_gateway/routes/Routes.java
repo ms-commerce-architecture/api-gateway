@@ -89,7 +89,7 @@ public class Routes {
     public RouterFunction<ServerResponse> inventoryServiceRoutes() {
         return GatewayRouterFunctions.route("inventory-service")
                 .route(
-                        RequestPredicates.path("/api/inventory"),
+                        RequestPredicates.path("/api/v1/inventory"),
                         HandlerFunctions.http("http://localhost:8082")
                 )
                 .filter(
